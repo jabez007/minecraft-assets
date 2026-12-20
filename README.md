@@ -1,8 +1,10 @@
 # minecraft-assets
 
-Provide minecraft 1.8.8, 1.9, 1.10, 1.11.2, 1.12, 1.13, 1.13.2, 1.14.4, 1.15.2, 1.16.1, 1.16.4, 1.17.1, 1.18.1, 1.19.1, 1.20.2, 1.21.1, 1.21.4, 1.21.5, 1.21.6, 1.21.7 and 1.21.8 assets along with json files that help to use them.
+This repository provides Minecraft Java Edition textures, block models, block states and JSON texture indexes. See [`data/`](data/) for all supported versions, including [26.1](data/26.1/) and [26.3](data/26.3/).
 
-Generated using [image_names.js](https://github.com/PrismarineJS/minecraft-jar-extractor/blob/master/image_names.js)
+Generated using [image_names.js](https://github.com/PrismarineJS/minecraft-jar-extractor/blob/master/image_names.js).
+
+In 26.3, `blocks_textures.json` and `items_textures.json` use the archive's `blocks/` and `items/` directories. For multipart blocks and composite items, the indexes give one representative texture. Use `blocks_states.json` and `blocks_models.json` for the full block definitions.
 
 ## Automated Updates
 
